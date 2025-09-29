@@ -1,0 +1,5 @@
+{
+  "name": "Générateur d'Exposés Académiques",
+  "description": "Une application web pour générer des exposés académiques sur un sujet donné et les exporter en formats DOCX et PDF avec une mise en page professionnelle.",
+  "requestFramePermissions": []
+}
